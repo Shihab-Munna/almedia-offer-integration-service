@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+.env
+.git
+.gitignore
+*.md
+test
+src
+tsconfig.json
+nest-cli.json
+

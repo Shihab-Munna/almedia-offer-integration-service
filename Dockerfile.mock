@@ -1,0 +1,19 @@
+FROM node:18-alpine
+
+WORKDIR /app
+
+# Install wget for healthcheck
+RUN apk add --no-cache wget
+
+# Install only express and cors (what mock server needs)
+# Don't use package.json to avoid installing better-sqlite3
+RUN npm install express@^4.18.2 cors@^2.8.5 --no-save
+
+# Copy mock server
+COPY mock-server.js ./
+
+# Expose port
+EXPOSE 3001
+
+# Start mock server
+CMD ["node", "mock-server.js"]
