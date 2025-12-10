@@ -21,8 +21,8 @@ A scalable NestJS application for extracting, validating, and storing offers fro
 
 ```bash
 # Clone the repository
-git clone <repository-url>
-cd almedia_backend_coding_challenge
+git clone https://github.com/Shihab-Munna/almedia-offer-integration-service.git
+cd almedia-offer-integration-service
 
 # Install dependencies
 npm install
